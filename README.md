@@ -1,0 +1,1 @@
+Smart Genie API - Node + Express with MVC(Model view controller) architecture.
